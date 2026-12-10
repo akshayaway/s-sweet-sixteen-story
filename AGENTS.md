@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Cinematic story
+- Keep one persistent R3F Canvas on the client-only home route; scroll advances a GSAP timeline and camera, so scenes remain one continuous world.
+- Keep chapter timing in pure `src/story/timeline.ts` and replaceable media in `src/story/assets.ts`; this separates story rules from rendering and personal assets.
+- Store all 3D material colors in the shared story palette and all interface styling in global semantic tokens; the two renderers need consistent art direction.
+- Use `data-scene-ready` for browser verification once the first frame draws; never infer WebGL success from compilation alone.
