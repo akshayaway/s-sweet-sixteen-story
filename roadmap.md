@@ -3,5 +3,7 @@
 - [x] Add sound controls, birthday reveal, gallery and wish interaction.
 - [x] Verify desktop/mobile rendering and story rules.
 - [x] Add Silver photos to gallery
-- [ ] Her own music (awaiting permission/other songs)
-- [ ] Publish shareable link
+- [ ] Add the uploaded soundtrack and verify playback.
+- [ ] Hide visible Lovable branding and republish the story.
+- [ ] Check published loading data and improve loading performance.
+- [x] Publish shareable link
